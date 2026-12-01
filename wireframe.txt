@@ -1,0 +1,62 @@
+MOVIE FINDER - WIREFRAME
+
+PAGE 1: HOME / SEARCH  (route: /)
+
+  Header
+    - Title: "Movie Finder" (centered)
+
+  Search form
+    - Text input, placeholder "Enter a movie title"
+    - "Search" button (disabled while empty or loading)
+
+  Results area (shows one of the following)
+    - Empty state: "Please search for a movie to display results."
+    - Loading: spinner + "Loading..."
+    - Error: "Error: <message>"
+    - Results grid: movie cards (1 column on mobile, up to 4 on wide screens)
+
+  Movie card (repeats for each result)
+    - Poster image (placeholder if none)
+    - Movie title
+    - Year and type (movie / series)
+    - "More Information" button -> goes to Page 2
+
+
+PAGE 2: MOVIE DETAILS  (route: /movie/:id)
+
+  Top
+    - "Back to search" button -> returns to Page 1
+
+  Main section (poster on the left, info on the right; stacked on mobile)
+    - Poster image
+    - Title
+    - Year, rating, runtime
+    - Genre tags
+    - Plot summary
+
+  Stats row (4 boxes)
+    - IMDb rating
+    - Metascore
+    - Released date
+    - Box office
+
+  Details list
+    - Director
+    - Writer
+    - Actors
+    - Language
+    - Awards
+
+  Other states
+    - Loading: spinner + "Loading..."
+    - Error: "Error: <message>"
+    - No data: "No movie details available."
+
+
+USER FLOW
+
+  1. User enters a movie title and clicks Search.
+  2. Results appear as cards.
+  3. User clicks "More Information" on a card.
+  4. Details page opens for that movie.
+  5. User clicks "Back to search" to return.
